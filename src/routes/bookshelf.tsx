@@ -24,6 +24,11 @@ import stLucys from "@/assets/books/st-lucys.jpg";
 import kafkaShore from "@/assets/books/kafka-on-the-shore.jpg";
 import janeEyre from "@/assets/books/jane-eyre.jpg";
 import aMercy from "@/assets/books/a-mercy.jpg";
+import aVisitFromTheGoonSquad from "@/assets/books/a-visit-from-the-goon-squad.jpg";
+import giovannisRoom from "@/assets/books/giovannis-room.jpg";
+import almond from "@/assets/books/almond.jpg";
+import humanActs from "@/assets/books/human-acts.jpg";
+import noLongerHuman from "@/assets/books/no-longer-human.jpg";
 
 export const Route = createFileRoute("/bookshelf")({
   component: Bookshelf,
@@ -52,6 +57,15 @@ type Book = {
 };
 
 const books: Book[] = [
+  {
+    title: "A Visit from the Goon Squad",
+    author: "By Jennifer Egan",
+    cover: aVisitFromTheGoonSquad,
+  },
+  { title: "Giovanni's Room", author: "By James Baldwin", cover: giovannisRoom },
+  { title: "Almond", author: "By Sohn Won-pyung", cover: almond },
+  { title: "Human Acts", author: "By Han Kang", cover: humanActs },
+  { title: "No Longer Human", author: "By Osamu Dazai", cover: noLongerHuman },
   { title: "Wuthering Heights", author: "By Emily Brontë", cover: wutheringHeights },
   { title: "Pachinko", author: "By Min Jin Lee", cover: pachinko },
   { title: "The Kite Runner", author: "By Khaled Hosseini", cover: kiteRunner },
