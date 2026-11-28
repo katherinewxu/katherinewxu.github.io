@@ -143,7 +143,7 @@ function Index() {
               <a href="https://inflection.ai/" target="_blank" rel="noopener noreferrer">
                 Inflection AI
               </a>{" "}
-              for the summer, working across research and engineering.
+              for the summer, working on post-training and trust and safety.
             </li>
             <li>
               [Winter 2026] I studied Modern Literature and Literary Criticism at{" "}
@@ -157,7 +157,7 @@ function Index() {
               <a href="https://www.apple.com/" target="_blank" rel="noopener noreferrer">
                 Apple
               </a>{" "}
-              for the summer, working across research and engineering.
+              for the summer on the Health Sensing team, supporting R&amp;D efforts.
             </li>
             <li>
               [2025] Our work on{" "}
