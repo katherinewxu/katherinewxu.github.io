@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteNav } from "@/components/SiteNav";
+import type { CSSProperties } from "react";
 
 export const Route = createFileRoute("/classes")({
   component: Classes,
@@ -19,7 +20,45 @@ export const Route = createFileRoute("/classes")({
   }),
 });
 
-const stanford: { code: string; title: string }[] = [
+type Course = { code: string; title: string };
+type CourseArea = "computing" | "humanities" | "science" | "engineering" | "society" | "arts";
+
+const courseAreas: Record<CourseArea, { label: string; color: string }> = {
+  computing: { label: "Computer science", color: "oklch(0.86 0.052 150 / 0.78)" },
+  humanities: { label: "Humanities", color: "oklch(0.91 0.055 72 / 0.82)" },
+  science: { label: "Science and medicine", color: "oklch(0.89 0.045 224 / 0.8)" },
+  engineering: { label: "Math, engineering, and design", color: "oklch(0.89 0.045 292 / 0.76)" },
+  society: { label: "Society and behavior", color: "oklch(0.91 0.045 18 / 0.76)" },
+  arts: { label: "Music and arts", color: "oklch(0.91 0.065 98 / 0.82)" },
+};
+
+const areaOrder = Object.keys(courseAreas) as CourseArea[];
+
+function getCourseArea(code: string): CourseArea {
+  const subject = code.split(" ")[0];
+
+  if (subject === "CS") return "computing";
+  if (["ENGLISH", "PHIL", "PWR", "OSPOXFRD"].includes(subject)) return "humanities";
+  if (["BIO", "EPS", "EARTHSYS", "EMED", "OCEANS", "OTOHNS"].includes(subject)) {
+    return "science";
+  }
+  if (["BIOE", "DESIGN", "ENGR", "MATH"].includes(subject)) return "engineering";
+  if (["MUSIC"].includes(subject)) return "arts";
+  return "society";
+}
+
+function markerStyle(area: CourseArea): CSSProperties {
+  const color = courseAreas[area].color;
+  return {
+    backgroundImage: `linear-gradient(177deg, transparent 34%, ${color} 34%, ${color} 86%, transparent 86%)`,
+    boxDecorationBreak: "clone",
+    WebkitBoxDecorationBreak: "clone",
+  };
+}
+
+const stanford: Course[] = [
+  { code: "CS 224V", title: "Agentic AI" },
+  { code: "CS 157", title: "Computational Logic" },
   { code: "CS 224R", title: "Deep Reinforcement Learning" },
   {
     code: "CS 235",
@@ -108,7 +147,7 @@ const stanford: { code: string; title: string }[] = [
   },
 ];
 
-const oxford: { code: string; title: string }[] = [
+const oxford: Course[] = [
   { code: "OSPOXFRD 57", title: "The Rise of the Woman Writer 1660-1860" },
   { code: "OSPOXFRD 195A", title: "Oxford Tutorial: Modern Literature and Literary Criticism" },
 ];
@@ -120,25 +159,41 @@ function Classes() {
       <article className="prose-academic mx-auto w-full max-w-3xl px-6 text-foreground">
         <h1>Classes</h1>
 
-        <h2 className="mt-2 text-xl font-semibold tracking-tight">At Stanford</h2>
+        <div className="font-ui mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[0.72rem] uppercase tracking-[0.1em] text-muted-foreground" aria-label="Course subject key">
+          {areaOrder.map((area) => (
+            <span key={area} className="whitespace-nowrap px-1.5 py-0.5" style={markerStyle(area)}>
+              {courseAreas[area].label}
+            </span>
+          ))}
+        </div>
+
+        <h2 className="mt-10 text-xl font-normal tracking-tight">At Stanford</h2>
         <hr className="my-3 border-border" />
         <p className="italic text-muted-foreground">Chronological order (newest first)</p>
         <ul className="space-y-1.5 pl-0">
           {stanford.map((c, i) => (
             <li key={`s-${i}`} className="grid gap-x-5 sm:grid-cols-[7.5rem_1fr]">
-              <span className="font-medium text-[oklch(0.36_0.08_150)]">{c.code}</span>
+              <span>
+                <span className="px-1 font-medium text-foreground" style={markerStyle(getCourseArea(c.code))}>
+                  {c.code}
+                </span>
+              </span>
               <span>{c.title}</span>
             </li>
           ))}
         </ul>
 
-        <h2 className="mt-10 text-xl font-semibold tracking-tight">At Oxford</h2>
+        <h2 className="mt-10 text-xl font-normal tracking-tight">At Oxford</h2>
         <hr className="my-3 border-border" />
         <p className="italic text-muted-foreground">Winter 2026</p>
         <ul className="space-y-1.5 pl-0">
           {oxford.map((c, i) => (
             <li key={`o-${i}`} className="grid gap-x-5 sm:grid-cols-[7.5rem_1fr]">
-              <span className="font-medium text-[oklch(0.36_0.08_150)]">{c.code}</span>
+              <span>
+                <span className="px-1 font-medium text-foreground" style={markerStyle(getCourseArea(c.code))}>
+                  {c.code}
+                </span>
+              </span>
               <span>{c.title}</span>
             </li>
           ))}

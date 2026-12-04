@@ -24,128 +24,155 @@ type Artwork = {
   title: string;
   year: string;
   image: string;
+  museum: string;
+  sourceUrl: string;
 };
 
 const artworks: Artwork[] = [
-  { artist: "Edward Hopper", title: "Morning Sun", year: "1952", image: "/art/morningsun.jpg" },
-  { artist: "George Luks", title: "Boxing Match", year: "1910", image: "/art/boxingmatch.jpg" },
-  { artist: "Mary Cassatt", title: "In the Loge", year: "1878", image: "/art/intheloge.jpg" },
-  { artist: "Jean-Michel Basquiat", title: "Untitled", year: "1981", image: "/art/untitled.jpg" },
   {
-    artist: "Vincent Van Gogh",
-    title: "Portrait of a Peasant (Patience Escalier)",
-    year: "1888",
-    image: "/art/patienceescalier.jpg",
+    artist: "Joseph Mallord William Turner",
+    title: "The Fighting Temeraire",
+    year: "1839",
+    image: "/art/fighting-temeraire.jpg",
+    museum: "National Gallery, London",
+    sourceUrl:
+      "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
   },
-  {
-    artist: "Francisco de Zurbarán",
-    title: "Christ & the Virgin in the House at Nazareth",
-    year: "c. 1630",
-    image: "/art/nazareth.jpg",
-  },
-  {
-    artist: "Marc Chagall",
-    title: "America Windows",
-    year: "1977",
-    image: "/art/americawindows.jpg",
-  },
-  { artist: "Mel Chin", title: "Spirit", year: "1994", image: "/art/spirit.jpg" },
-  { artist: "Gustav Klimt", title: "The Kiss", year: "c. 1907–1909", image: "/art/thekiss.jpg" },
-  { artist: "Diego Velázquez", title: "Las Meninas", year: "1656", image: "/art/lasmeninas.jpg" },
-  { artist: "Chris Burden", title: "Urban Light", year: "2008", image: "/art/urbanlight.jpg" },
-  {
-    artist: "Georgia O'Keeffe",
-    title: "The Lawrence Tree",
-    year: "1929",
-    image: "/art/lawrencetree.jpg",
-  },
-  {
-    artist: "Artemisia Gentileschi",
-    title: "Judith & Her Maidservant with the Head of Holofernes",
-    year: "c. 1623–1625",
-    image: "/art/judith.jpg",
-  },
-  {
-    artist: "Johannes Vermeer",
-    title: "The Milkmaid",
-    year: "c. 1657–1658",
-    image: "/art/themilkmaid.jpg",
-  },
-  {
-    artist: "Kehinde Wiley",
-    title: "Portrait of Andries Stilte II",
-    year: "2006",
-    image: "/art/andriesstilteii.jpg",
-  },
-  {
-    artist: "Berthe Morisot",
-    title: "The Harbor at Lorient",
-    year: "1869",
-    image: "/art/theharboratlorient.jpg",
-  },
-  {
-    artist: "John Singer Sargent",
-    title: "The Daughters of Edward Darley Boit",
-    year: "1882",
-    image: "/art/thedaughters.jpg",
-  },
-  {
-    artist: "Gian Lorenzo Bernini",
-    title: "Ecstasy of Saint Teresa",
-    year: "1647–1652",
-    image: "/art/ecstasyofstteresa.jpg",
-  },
-  {
-    artist: "Rembrandt",
-    title: "Saint Bartholomew",
-    year: "1661",
-    image: "/art/stbartholomew.jpg",
-  },
-  {
-    artist: "Claude Monet",
-    title: "The Portal of Rouen Cathedral in Morning Light",
-    year: "1894",
-    image: "/art/rouencathedral.jpg",
-  },
-  { artist: "Ruth Asawa", title: "Faces", year: "c. 1960–2000", image: "/art/faces.jpg" },
-  {
-    artist: "Dominique Fung",
-    title: "Sans Les Mains",
-    year: "2022",
-    image: "/art/sanslesmains.jpg",
-  },
-  {
-    artist: "Ai Weiwei",
-    title: "Treasure Box (宝盒)",
-    year: "2014",
-    image: "/art/treasurebox.jpg",
-  },
-  { artist: "Edward Hopper", title: "Gas", year: "1940", image: "/art/gas.jpg" },
   {
     artist: "Paul Delaroche",
     title: "The Execution of Lady Jane Grey",
     year: "1833",
     image: "/art/ladyjanegrey.jpg",
+    museum: "National Gallery, London",
+    sourceUrl: "https://www.nationalgallery.org.uk/paintings/paul-delaroche-the-execution-of-lady-jane-grey",
+  },
+  {
+    artist: "Jeong Seon",
+    title: "Painting of a Scholar Gazing at a Waterfall",
+    year: "Joseon dynasty",
+    image: "/art/scholar-waterfall.jpg",
+    museum: "National Museum of Korea",
+    sourceUrl:
+      "https://www.museum.go.kr/ENG/contents/E0402000000.do?relicId=6022&schM=view&searchId=search",
   },
   {
     artist: "Kim Whanki",
     title: "05-IV-71 #200 (Universe)",
     year: "1971",
     image: "/art/universe-kim-whanki.jpg",
+    museum: "Global Sae-A Art Space",
+    sourceUrl: "https://www.globalsaeaartspace.com/artworks/101-whanki-kim-05-iv-71-200-universe-1971/",
+  },
+  {
+    artist: "Gustave Caillebotte",
+    title: "Paris Street; Rainy Day",
+    year: "1877",
+    image: "/art/paris-street.jpg",
+    museum: "Art Institute of Chicago",
+    sourceUrl: "https://www.artic.edu/artworks/20684/paris-street-rainy-day",
+  },
+  {
+    artist: "Jan Asselijn",
+    title: "The Threatened Swan",
+    year: "c. 1650",
+    image: "/art/threatened-swan.jpg",
+    museum: "Rijksmuseum",
+    sourceUrl:
+      "https://www.rijksmuseum.nl/en/collection/object/The-Threatened-Swan--22040f90565e730131983a44a85b989f",
+  },
+  {
+    artist: "Jan van Eyck",
+    title: "The Arnolfini Portrait",
+    year: "1434",
+    image: "/art/arnolfini-portrait.jpg",
+    museum: "National Gallery, London",
+    sourceUrl: "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+  },
+  {
+    artist: "Frederic Edwin Church",
+    title: "Twilight in the Wilderness",
+    year: "1860",
+    image: "/art/twilight-wilderness.jpg",
+    museum: "Cleveland Museum of Art",
+    sourceUrl: "https://www.clevelandart.org/art/1965.233",
+  },
+  {
+    artist: "Jeong Seon",
+    title: "Painting of a Returning Boat",
+    year: "Joseon dynasty",
+    image: "/art/returning-boat.jpg",
+    museum: "National Museum of Korea",
+    sourceUrl:
+      "https://www.museum.go.kr/ENG/contents/E0402000000.do?relicId=8662&schM=view&searchId=search",
+  },
+  {
+    artist: "Jules Breton",
+    title: "The Song of the Lark",
+    year: "1884",
+    image: "/art/song-of-the-lark.jpg",
+    museum: "Art Institute of Chicago",
+    sourceUrl: "https://www.artic.edu/artworks/94841/the-song-of-the-lark",
+  },
+  {
+    artist: "Thomas Cole",
+    title: "The Voyage of Life: Youth",
+    year: "1842",
+    image: "/art/voyage-youth.jpg",
+    museum: "National Gallery of Art, Washington",
+    sourceUrl: "https://www.nga.gov/artworks/52451-voyage-life-youth",
+  },
+  {
+    artist: "Gustave Caillebotte",
+    title: "The Floor Scrapers",
+    year: "1875",
+    image: "/art/floor-scrapers.jpg",
+    museum: "Musée d'Orsay",
+    sourceUrl: "https://www.musee-orsay.fr/en/artworks/les-raboteurs-de-parquet-105",
+  },
+  {
+    artist: "Hieronymus Bosch",
+    title: "The Garden of Earthly Delights",
+    year: "c. 1490 to 1500",
+    image: "/art/garden-earthly-delights.jpg",
+    museum: "Museo Nacional del Prado",
+    sourceUrl:
+      "https://www.museodelprado.es/en/the-collection/art-work/the-garden-of-earthly-delights/02388242-6d6a-4e9e-a992-e1311eab3609",
+  },
+  {
+    artist: "Lawrence Alma-Tadema",
+    title: "Spring",
+    year: "1894",
+    image: "/art/spring-alma-tadema.jpg",
+    museum: "J. Paul Getty Museum",
+    sourceUrl: "https://www.getty.edu/art/collection/object/103RC9",
+  },
+  {
+    artist: "Winslow Homer",
+    title: "The Gulf Stream",
+    year: "1899, reworked by 1906",
+    image: "/art/gulf-stream.jpg",
+    museum: "The Metropolitan Museum of Art",
+    sourceUrl: "https://www.metmuseum.org/art/collection/search/11122",
   },
 ];
 
 function ArtworkCard({ artwork }: { artwork: Artwork }) {
   return (
     <figure className="mb-11 break-inside-avoid-column">
-      <div className="overflow-hidden bg-[oklch(0.93_0.015_85)] shadow-[0_12px_32px_-24px_oklch(0.25_0.04_150_/_0.55)]">
+      <a
+        href={artwork.sourceUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`View ${artwork.title} in the ${artwork.museum} collection`}
+        className="block overflow-hidden bg-[oklch(0.93_0.015_85)] shadow-[0_12px_32px_-24px_oklch(0.25_0.04_150_/_0.55)]"
+      >
         <img
           src={artwork.image}
           alt={`${artwork.title} by ${artwork.artist}`}
           loading="lazy"
           className="block h-auto w-full"
         />
-      </div>
+      </a>
       <figcaption className="mt-3.5">
         <p className="font-ui text-[0.68rem] font-medium uppercase tracking-[0.14em] text-[oklch(0.4_0.08_150)]">
           {artwork.artist}
@@ -153,6 +180,14 @@ function ArtworkCard({ artwork }: { artwork: Artwork }) {
         <p className="mt-1 text-[1.02rem] leading-snug text-foreground">
           <em>{artwork.title}</em>, {artwork.year}
         </p>
+        <a
+          href={artwork.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-ui mt-1.5 inline-block text-[0.76rem] text-[oklch(0.36_0.075_154)] hover:underline"
+        >
+          {artwork.museum}
+        </a>
       </figcaption>
     </figure>
   );
