@@ -322,32 +322,34 @@ function Portfolio() {
               Google Scholar
             </a>
           </div>
-          <div className="border-t border-foreground/20">
+          <div>
             {publications.map((publication) => (
               <article
                 key={publication.title}
-                className="grid grid-cols-[6rem_minmax(0,1fr)] items-start gap-4 border-b border-foreground/20 py-5 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-6"
+                className="grid grid-cols-[6rem_minmax(0,1fr)] items-stretch gap-4 border-b border-foreground/20 py-3.5 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-5"
               >
-                <img
-                  src={publication.image}
-                  alt={publication.imageAlt}
-                  loading="lazy"
-                  className="aspect-square w-[6rem] object-cover sm:w-[8.5rem]"
-                />
-                <div className="min-w-0 pt-0.5">
+                <div className="relative min-h-[6rem] overflow-hidden sm:min-h-[8.5rem]">
+                  <img
+                    src={publication.image}
+                    alt={publication.imageAlt}
+                    loading="lazy"
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
+                </div>
+                <div className="min-w-0">
                   <h3 className="font-bookshelf text-[1.18rem] font-normal leading-[1.18] tracking-[-0.02em] text-foreground sm:text-[1.65rem] sm:tracking-[-0.025em]">
                     {publication.title}
                   </h3>
-                  <p className="mt-2 text-[0.92rem] font-medium leading-snug text-foreground/90">
+                  <p className="mt-1.5 text-[0.92rem] font-medium leading-snug text-foreground/90">
                     {renderAuthors(publication.authors)}
                   </p>
-                  <p className="mt-2 text-[0.95rem] text-foreground/70">
+                  <p className="mt-1.5 text-[0.95rem] text-foreground/70">
                     {publication.venue} ({publication.year})
                   </p>
-                  <p className="mt-2 text-[0.95rem] leading-relaxed text-foreground/80">
+                  <p className="mt-1.5 text-[0.95rem] leading-[1.45] text-foreground/80">
                     {publication.description}
                   </p>
-                  <div className="mt-2 flex gap-4 text-[0.95rem]">
+                  <div className="mt-1.5 flex gap-4 text-[0.95rem]">
                     <a
                       href={publication.href}
                       target="_blank"
@@ -373,7 +375,7 @@ function Portfolio() {
           </div>
         </section>
 
-        <section className="mt-14 not-prose" aria-labelledby="projects-heading">
+        <section className="mt-10 not-prose" aria-labelledby="projects-heading">
           <div className="flex items-end justify-between border-b border-foreground/25 pb-3">
             <h2 id="projects-heading" className="text-2xl font-normal text-foreground">
               Projects
@@ -382,8 +384,8 @@ function Portfolio() {
               {visibleProjects.length} project{visibleProjects.length === 1 ? "" : "s"}
             </p>
           </div>
-          <div className="flex flex-wrap items-end justify-between gap-5 border-b border-foreground/25 pb-4">
-            <div className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
+          <div className="flex flex-wrap items-end justify-between gap-4 border-b border-foreground/25 pb-3">
+            <div className="mt-2 flex flex-wrap gap-x-6 gap-y-1.5">
               {filters.map((filter) => {
                 const isActive = activeFilter === filter;
                 return (
@@ -406,19 +408,21 @@ function Portfolio() {
             </div>
           </div>
 
-          <div className="mt-8 border-t border-foreground/25">
+          <div className="mt-3">
             {visibleProjects.map((project) => (
               <article
                 key={project.title}
-                className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-start gap-4 border-b border-foreground/25 py-4 sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-5"
+                className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-stretch gap-4 border-b border-foreground/25 py-3 sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-5"
               >
-                <img
-                  src={project.image}
-                  alt={project.imageAlt}
-                  loading="lazy"
-                  className="aspect-square w-[5.5rem] object-cover sm:w-[7.5rem]"
-                />
-                <div className="min-w-0 pt-0.5">
+                <div className="relative min-h-[5.5rem] overflow-hidden sm:min-h-[7.5rem]">
+                  <img
+                    src={project.image}
+                    alt={project.imageAlt}
+                    loading="lazy"
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
+                </div>
+                <div className="min-w-0">
                   <h3 className="font-ui text-lg font-medium leading-snug text-foreground sm:text-xl">
                     {project.href ? (
                       <a
@@ -433,10 +437,10 @@ function Portfolio() {
                       project.title
                     )}
                   </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-foreground/80">
+                  <p className="mt-1 text-sm leading-[1.45] text-foreground/80">
                     {project.blurb}
                   </p>
-                  <p className="mt-2 text-sm text-foreground/60">
+                  <p className="mt-1.5 text-sm leading-snug text-foreground/60">
                     {project.category} · {project.tags.join(" · ")}
                   </p>
                   {project.codeHref && (
@@ -444,7 +448,7 @@ function Portfolio() {
                       href={project.codeHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-2 inline-block text-sm underline-offset-4 hover:underline"
+                      className="mt-1.5 inline-block text-sm underline-offset-4 hover:underline"
                     >
                       [Code]
                     </a>
