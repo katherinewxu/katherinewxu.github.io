@@ -326,30 +326,30 @@ function Portfolio() {
             {publications.map((publication) => (
               <article
                 key={publication.title}
-                className="grid grid-cols-[6rem_minmax(0,1fr)] items-stretch gap-4 border-b border-foreground/20 py-3.5 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-5"
+                className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-start gap-4 border-b border-foreground/20 py-3.5 sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-5"
               >
-                <div className="relative min-h-[6rem] overflow-hidden sm:min-h-[8.5rem]">
+                <div className="aspect-square overflow-hidden">
                   <img
                     src={publication.image}
                     alt={publication.imageAlt}
                     loading="lazy"
-                    className="absolute inset-0 h-full w-full object-cover"
+                    className="h-full w-full object-cover"
                   />
                 </div>
                 <div className="min-w-0">
-                  <h3 className="font-bookshelf text-[1.18rem] font-normal leading-[1.18] tracking-[-0.02em] text-foreground sm:text-[1.65rem] sm:tracking-[-0.025em]">
+                  <h3 className="font-ui text-lg font-medium leading-snug text-foreground sm:text-xl">
                     {publication.title}
                   </h3>
-                  <p className="mt-1.5 text-[0.92rem] font-medium leading-snug text-foreground/90">
+                  <p className="mt-1.5 text-sm font-medium leading-snug text-foreground/90">
                     {renderAuthors(publication.authors)}
                   </p>
-                  <p className="mt-1.5 text-[0.95rem] text-foreground/70">
+                  <p className="mt-1.5 text-sm text-foreground/70">
                     {publication.venue} ({publication.year})
                   </p>
-                  <p className="mt-1.5 text-[0.95rem] leading-[1.45] text-foreground/80">
+                  <p className="mt-1.5 text-sm leading-[1.45] text-foreground/80">
                     {publication.description}
                   </p>
-                  <div className="mt-1.5 flex gap-4 text-[0.95rem]">
+                  <div className="mt-1.5 flex gap-4 text-sm">
                     <a
                       href={publication.href}
                       target="_blank"
@@ -412,14 +412,14 @@ function Portfolio() {
             {visibleProjects.map((project) => (
               <article
                 key={project.title}
-                className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-stretch gap-4 border-b border-foreground/25 py-3 sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-5"
+                className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-start gap-4 border-b border-foreground/25 py-3.5 sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-5"
               >
-                <div className="relative min-h-[5.5rem] overflow-hidden sm:min-h-[7.5rem]">
+                <div className="aspect-square overflow-hidden">
                   <img
                     src={project.image}
                     alt={project.imageAlt}
                     loading="lazy"
-                    className="absolute inset-0 h-full w-full object-cover"
+                    className="h-full w-full object-cover"
                   />
                 </div>
                 <div className="min-w-0">
