@@ -61,7 +61,7 @@ const items: Item[] = [
     org: "Lila Sciences",
     orgUrl: "https://www.lila.ai/",
     logoDomain: "lila.ai",
-    period: "2026",
+    period: "September - December 2026",
     description:
       "Co-developed Rehearsal, a procedural-memory system that helps scientific coding agents turn verified failures into reusable diagnostic checks. Built and evaluated isolated agent workflows across 5,727 runs, including executable probes, deterministic routing, drift-aware lifecycle controls, and safeguards for lab-specific scientific workflows.",
   },
