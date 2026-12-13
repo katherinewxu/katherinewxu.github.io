@@ -63,7 +63,7 @@ const items: Item[] = [
     logoDomain: "lila.ai",
     period: "September - December 2026",
     description:
-      "Co-developed a procedural memory system that helps scientific coding agents retain and apply verified diagnostic knowledge across independent sessions. Designed evaluation environments and reusable checks for computational biology workflows, with safeguards for software drift, changing lab protocols, and false positives.",
+      "Developed a procedural memory system that helps scientific coding agents retain and apply verified diagnostic knowledge across independent sessions. Designed evaluation environments and reusable checks for computational biology workflows, with safeguards for software drift, changing lab protocols, and false positives.",
   },
   {
     role: "Member of Technical Staff Intern",
