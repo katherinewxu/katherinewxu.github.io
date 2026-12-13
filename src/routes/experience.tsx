@@ -63,7 +63,7 @@ const items: Item[] = [
     logoDomain: "lila.ai",
     period: "September - December 2026",
     description:
-      "Investigated how scientific coding agents carry diagnostic judgment across independent sessions. Built memory and evaluation systems that translate verified failures into reusable checks for computational biology workflows, with safeguards for software drift, changing lab protocols, and false positives.",
+      "Co-developed a procedural memory system that helps scientific coding agents retain and apply verified diagnostic knowledge across independent sessions. Designed evaluation environments and reusable checks for computational biology workflows, with safeguards for software drift, changing lab protocols, and false positives.",
   },
   {
     role: "Member of Technical Staff Intern",
