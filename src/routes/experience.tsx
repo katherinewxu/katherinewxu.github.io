@@ -56,7 +56,7 @@ const items: Item[] = [
       "Research interests include evaluation and verification for AI-scientist agents, memory, and reproducible scientific workflows.",
   },
   {
-    role: "Researcher",
+    role: "ML Scientist for Biology Co-op",
     team: "Scientific Agent Memory",
     org: "Lila Sciences",
     orgUrl: "https://www.lila.ai/",
