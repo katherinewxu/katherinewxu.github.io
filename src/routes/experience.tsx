@@ -63,7 +63,7 @@ const items: Item[] = [
     logoDomain: "lila.ai",
     period: "September - December 2026",
     description:
-      "Co-developed Rehearsal, a procedural-memory system that helps scientific coding agents turn verified failures into reusable diagnostic checks. Built and evaluated isolated agent workflows across 5,727 runs, including executable probes, deterministic routing, drift-aware lifecycle controls, and safeguards for lab-specific scientific workflows.",
+      "Investigated how scientific coding agents carry diagnostic judgment across independent sessions. Built memory and evaluation systems that translate verified failures into reusable checks for computational biology workflows, with safeguards for software drift, changing lab protocols, and false positives.",
   },
   {
     role: "Member of Technical Staff Intern",
