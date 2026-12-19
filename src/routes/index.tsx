@@ -32,18 +32,13 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <main className="min-h-screen pb-16 md:pb-24">
+    <main className="home-page min-h-screen pb-16 md:pb-24">
       <SiteNav />
 
-      <header className="mx-auto max-w-3xl px-6 pb-12 pt-24 sm:pt-28">
-        <h1 className="font-display text-5xl font-normal tracking-[-0.02em] text-foreground">
-          Katherine Wang Xu
-        </h1>
-      </header>
-
-      <article className="prose-academic mx-auto w-full max-w-3xl px-6 text-foreground">
+      <article className="home-editorial prose-academic mx-auto w-full px-6 pt-12 text-foreground sm:pt-[4.25rem]">
         <p>
-          I am a student at Stanford University pursuing a B.S. in Symbolic Systems (
+          <strong className="home-accent-name">Katherine Wang Xu</strong> is a student at Stanford
+          University pursuing a B.S. in Symbolic Systems (
           <a href="https://symsys.stanford.edu/" target="_blank" rel="noopener noreferrer">
             What's SymSys?
           </a>
@@ -97,7 +92,7 @@ function Index() {
           Feel free to reach me at <a href="mailto:kwx04@stanford.edu">kwx04@stanford.edu</a>.
         </p>
 
-        <nav aria-label="Profile links" className="mt-10 flex flex-wrap items-center gap-x-2">
+        <nav aria-label="Profile links" className="mt-8 flex flex-wrap items-center gap-x-2">
           {profileLinks.map((profileLink, index) => (
             <span key={profileLink.label}>
               {index > 0 && <span className="mr-2 text-foreground/45">/</span>}
@@ -108,8 +103,8 @@ function Index() {
           ))}
         </nav>
 
-        <section className="mt-20" aria-labelledby="updates-heading">
-          <h2 id="updates-heading" className="font-display text-3xl font-normal">
+        <section className="mt-16" aria-labelledby="updates-heading">
+          <h2 id="updates-heading" className="home-accent-heading">
             Updates
           </h2>
           <ul className="mt-5 list-disc space-y-2 pl-5 text-[1rem] leading-[1.5] marker:text-foreground/45">
