@@ -48,20 +48,32 @@ function Index() {
 
         <p>
           Katherine is interested in building AI systems that model and engineer the physical
-          world, especially biology, and accelerate scientific discovery without compromising
-          rigor. At Stanford, she studies reliable AI-scientist agents in James Zou's{" "}
+          world, especially biology. Through James Zou's{" "}
           <a href="https://www.james-zou.com/" target="_blank" rel="noopener noreferrer">
             Stanford AI for Science Lab
           </a>
-          . Previously, she worked at{" "}
+          {" "}
+          and earlier work with Stanford's{" "}
+          <a href="https://pac.stanford.edu/" target="_blank" rel="noopener noreferrer">
+            Partnership in AI-Assisted Care
+          </a>
+          , she studies how AI systems can conduct, verify, and learn from scientific work,
+          spanning agent evaluation and memory, genomic foundation models, and clinical computer
+          vision. At{" "}
+          <a href="https://www.lila.ai/" target="_blank" rel="noopener noreferrer">
+            Lila Sciences
+          </a>
+          , she developed procedural memory systems for scientific agents and evaluations grounded
+          in downstream scientific accuracy. Previously, Katherine worked on RL post-training and
+          trust and safety at{" "}
           <a href="https://inflection.ai/" target="_blank" rel="noopener noreferrer">
             Inflection AI
           </a>{" "}
-          and{" "}
+          and built 3D data infrastructure for health-sensing R&amp;D at{" "}
           <a href="https://www.apple.com/" target="_blank" rel="noopener noreferrer">
             Apple
-          </a>{" "}
-          in roles that combined research and engineering.
+          </a>
+          .
         </p>
 
         <p>
