@@ -43,11 +43,11 @@ function Index() {
             What's SymSys?
           </a>
           ) and concurrently pursuing an M.S. in Computer Science, concentrating in AI in both
-          programs. She also studied modern literature and literary criticism at{" "}
+          programs. She spent Winter Quarter 2026 abroad at{" "}
           <a href="https://www.magd.ox.ac.uk/" target="_blank" rel="noopener noreferrer">
             Magdalen College, Oxford
           </a>
-          .
+          , where she studied modern literature and literary criticism.
         </p>
 
         <p>
@@ -141,11 +141,11 @@ function Index() {
               for the summer, working on post-training and trust and safety.
             </li>
             <li>
-              [Winter 2026] Katherine studied Modern Literature and Literary Criticism at{" "}
+              [Winter 2026] Katherine spent the quarter abroad at{" "}
               <a href="https://www.magd.ox.ac.uk/" target="_blank" rel="noopener noreferrer">
                 Magdalen College, Oxford
               </a>
-              .
+              , studying modern literature and literary criticism.
             </li>
             <li>
               [06/23/2025] Katherine joined{" "}
