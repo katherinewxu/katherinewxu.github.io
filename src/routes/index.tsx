@@ -35,7 +35,7 @@ function Index() {
     <main className="home-page min-h-screen pb-16 md:pb-24">
       <SiteNav />
 
-      <article className="home-editorial prose-academic mx-auto w-full px-6 pt-12 text-foreground sm:pt-[4.25rem]">
+      <article className="home-editorial prose-academic mx-auto w-full px-[24px] pt-12 text-foreground sm:pt-[4.5rem]">
         <p>
           <strong className="home-accent-name">Katherine Wang Xu</strong> is a student at Stanford
           University pursuing a B.S. in Symbolic Systems (
@@ -43,7 +43,11 @@ function Index() {
             What's SymSys?
           </a>
           ) and concurrently pursuing an M.S. in Computer Science, concentrating in AI in both
-          programs.
+          programs. She also studied modern literature and literary criticism at{" "}
+          <a href="https://www.magd.ox.ac.uk/" target="_blank" rel="noopener noreferrer">
+            Magdalen College, Oxford
+          </a>
+          .
         </p>
 
         <p>
@@ -63,9 +67,12 @@ function Index() {
           <a href="https://www.lila.ai/" target="_blank" rel="noopener noreferrer">
             Lila Sciences
           </a>
-          , she developed procedural memory systems for scientific agents and evaluations grounded
-          in downstream scientific accuracy. Previously, Katherine worked on RL post-training and
-          trust and safety at{" "}
+          , she developed procedural memory systems for scientific agents and evaluations measuring
+          their effect on scientific accuracy.
+        </p>
+
+        <p>
+          Previously, Katherine worked on RL post-training and trust and safety at{" "}
           <a href="https://inflection.ai/" target="_blank" rel="noopener noreferrer">
             Inflection AI
           </a>{" "}
@@ -73,24 +80,16 @@ function Index() {
           <a href="https://www.apple.com/" target="_blank" rel="noopener noreferrer">
             Apple
           </a>
-          .
-        </p>
-
-        <p>
-          She is also devoted to the humanities. From studying literature and literary criticism
-          at Oxford to thinking through the ethics of AI, Katherine believes the questions worth
-          asking about technology are ultimately questions about people, language, and meaning.
+          . Her technical work is shaped by a broader interest in language, ethics, and the human
+          questions surrounding technology.
         </p>
 
         <p>
           In her free time, Katherine enjoys exploring the outdoors, sampling the local food scene,
           curating increasingly niche Spotify playlists, and reading. Some of her favorite books
           can be found{" "}
-          <Link to="/bookshelf">here</Link>.
-        </p>
-
-        <p>
-          She can be reached at <a href="mailto:kwx04@stanford.edu">kwx04@stanford.edu</a>.
+          <Link to="/bookshelf">here</Link>. She can be reached at{" "}
+          <a href="mailto:kwx04@stanford.edu">kwx04@stanford.edu</a>.
         </p>
 
         <nav aria-label="Profile links" className="mt-8 flex flex-wrap items-center gap-x-2">

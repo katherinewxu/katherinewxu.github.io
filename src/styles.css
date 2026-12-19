@@ -242,12 +242,12 @@
 
   .home-editorial {
     max-width: 1072px;
-    font-size: 1.12rem;
-    line-height: 1.625;
+    font-size: 19px;
+    line-height: 30.875px;
   }
 
   .home-editorial p {
-    margin-bottom: 1rem;
+    margin-bottom: 16px;
     text-wrap: pretty;
   }
 
