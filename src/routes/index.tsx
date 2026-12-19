@@ -42,20 +42,8 @@ function Index() {
           <a href="https://symsys.stanford.edu/" target="_blank" rel="noopener noreferrer">
             What's SymSys?
           </a>
-          ) with a concentration in AI and concurrently pursuing an M.S. in Computer Science (AI),
-          advised by{" "}
-          <a
-            href="https://www.linkedin.com/in/jerrycainjr/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Jerry Cain
-          </a>{" "}
-          and Professor{" "}
-          <a href="https://stanford.edu/~eadeli/" target="_blank" rel="noopener noreferrer">
-            Ehsan Adeli
-          </a>
-          .
+          ) and concurrently pursuing an M.S. in Computer Science, concentrating in AI in both
+          programs.
         </p>
 
         <p>
