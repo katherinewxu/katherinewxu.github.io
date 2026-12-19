@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Source+Sans+3:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Marcellus&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Source+Sans+3:wght@400;500;600;700&display=swap");
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
@@ -175,7 +175,7 @@
   }
 
   h1 {
-    font-family: "ET Book", Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    font-family: "Marcellus", "ET Book", Palatino, "Palatino Linotype", Georgia, serif;
     font-weight: 400;
   }
 
@@ -210,7 +210,7 @@
   }
 
   .prose-academic h1 {
-    font-family: "ET Book", Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    font-family: "Marcellus", "ET Book", Palatino, "Palatino Linotype", Georgia, serif;
     font-size: clamp(2.1rem, 5vw, 3rem);
     font-weight: 400;
     line-height: 1.1;
@@ -232,7 +232,7 @@
   }
 
   .font-display {
-    font-family: "ET Book", Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    font-family: "Marcellus", "ET Book", Palatino, "Palatino Linotype", Georgia, serif;
     font-feature-settings: "liga", "onum";
   }
 
@@ -253,9 +253,9 @@
 
   .home-accent-name,
   .home-editorial .home-accent-heading {
-    font-family: "Cormorant Garamond", "Newsreader", Garamond, Georgia, serif;
-    font-weight: 700;
-    letter-spacing: -0.018em;
+    font-family: "Marcellus", "Newsreader", Garamond, Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.008em;
     text-transform: uppercase;
   }
 
@@ -266,7 +266,7 @@
 
   .home-editorial .home-accent-heading {
     font-size: 1.65rem;
-    font-weight: 700;
+    font-weight: 400;
     line-height: 1.1;
   }
 }
