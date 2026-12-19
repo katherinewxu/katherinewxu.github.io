@@ -47,13 +47,13 @@ function Index() {
         </p>
 
         <p>
-          I am interested in building AI systems that model and engineer the physical world,
-          especially biology, and accelerate scientific discovery without compromising rigor. At
-          Stanford, I study reliable AI-scientist agents in James Zou's{" "}
+          Katherine is interested in building AI systems that model and engineer the physical
+          world, especially biology, and accelerate scientific discovery without compromising
+          rigor. At Stanford, she studies reliable AI-scientist agents in James Zou's{" "}
           <a href="https://www.james-zou.com/" target="_blank" rel="noopener noreferrer">
             Stanford AI for Science Lab
           </a>
-          . Previously, I worked at{" "}
+          . Previously, she worked at{" "}
           <a href="https://inflection.ai/" target="_blank" rel="noopener noreferrer">
             Inflection AI
           </a>{" "}
@@ -65,19 +65,20 @@ function Index() {
         </p>
 
         <p>
-          I'm also devoted to the humanities. From studying literature and literary criticism at
-          Oxford to thinking through the ethics of AI, I believe the questions worth asking about
-          technology are ultimately questions about people, language, and meaning.
+          She is also devoted to the humanities. From studying literature and literary criticism
+          at Oxford to thinking through the ethics of AI, Katherine believes the questions worth
+          asking about technology are ultimately questions about people, language, and meaning.
         </p>
 
         <p>
-          In my free time, I enjoy exploring the outdoors, sampling the local food scene, curating
-          increasingly niche Spotify playlists, and reading. Some of my favorite books can be found{" "}
+          In her free time, Katherine enjoys exploring the outdoors, sampling the local food scene,
+          curating increasingly niche Spotify playlists, and reading. Some of her favorite books
+          can be found{" "}
           <Link to="/bookshelf">here</Link>.
         </p>
 
         <p>
-          Feel free to reach me at <a href="mailto:kwx04@stanford.edu">kwx04@stanford.edu</a>.
+          She can be reached at <a href="mailto:kwx04@stanford.edu">kwx04@stanford.edu</a>.
         </p>
 
         <nav aria-label="Profile links" className="mt-8 flex flex-wrap items-center gap-x-2">
@@ -97,7 +98,7 @@ function Index() {
           </h2>
           <ul className="mt-5 list-disc space-y-2 pl-5 text-[1rem] leading-[1.5] marker:text-foreground/45">
             <li>
-              [09/2026] Our work,{" "}
+              [09/2026] Katherine's work,{" "}
               <a
                 href="https://openreview.net/forum?id=Ra1o0e3uMs"
                 target="_blank"
@@ -110,7 +111,7 @@ function Index() {
               models.
             </li>
             <li>
-              [08/04/2026] Our Stanford iGEM work on competitive DUX4 inhibition for FSHD is now
+              [08/04/2026] Stanford iGEM's work on competitive DUX4 inhibition for FSHD is now
               available as a{" "}
               <a
                 href="https://www.biorxiv.org/content/10.64898/2026.08.04.742607v3.abstract"
@@ -122,28 +123,28 @@ function Index() {
               .
             </li>
             <li>
-              [06/22/2026] I joined{" "}
+              [06/22/2026] Katherine joined{" "}
               <a href="https://inflection.ai/" target="_blank" rel="noopener noreferrer">
                 Inflection AI
               </a>{" "}
               for the summer, working on post-training and trust and safety.
             </li>
             <li>
-              [Winter 2026] I studied Modern Literature and Literary Criticism at{" "}
+              [Winter 2026] Katherine studied Modern Literature and Literary Criticism at{" "}
               <a href="https://www.magd.ox.ac.uk/" target="_blank" rel="noopener noreferrer">
                 Magdalen College, Oxford
               </a>
               .
             </li>
             <li>
-              [06/23/2025] I joined{" "}
+              [06/23/2025] Katherine joined{" "}
               <a href="https://www.apple.com/" target="_blank" rel="noopener noreferrer">
                 Apple
               </a>{" "}
               for the summer on the Health Sensing team, supporting R&amp;D efforts.
             </li>
             <li>
-              [2025] Our work on{" "}
+              [2025] Katherine's work on{" "}
               <a
                 href="https://ojs.aaai.org/index.php/AAAI/article/view/35342"
                 target="_blank"
@@ -162,7 +163,7 @@ function Index() {
               >
                 iGEM Grand Jamboree in Paris
               </a>{" "}
-              for our project, “dux.”
+              for the team's project, “dux.”
             </li>
           </ul>
         </section>
